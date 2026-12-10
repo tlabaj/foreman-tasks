@@ -16,3 +16,5 @@ jobs:
     uses: theforeman/actions/.github/workflows/foreman_plugin_js.yml@v1
     with:
       plugin: foreman-tasks
+      # Temporary: exercise PF6 Foreman until #11422 merges. Do not land this pin.
+      foreman_version: refs/pull/11422/head
